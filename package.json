@@ -1,0 +1,12 @@
+{
+  "name": "github-actions-security-audit-mcp",
+  "version": "0.1.0",
+  "description": "GitHub Actions security audit MCP server + Claude Code plugin + CLI. Catch mutable action tags (pin to commit SHAs), write-all/missing GITHUB_TOKEN permissions, pull_request_target pwn requests, script injection in run steps, secrets in shell, curl|bash. Auto-harden YAML, pinning plan with gh api commands + Dependabot config. Zero dependencies, no API key, workflow text never leaves your machine.",
+  "bin": { "github-actions-security-audit": "bin/github-actions-security-audit.js" },
+  "main": "src/lib.js",
+  "files": ["bin", "src", "skills", ".claude-plugin", ".mcp.json", "glama.json", "README.md", "LICENSE"],
+  "scripts": { "test": "node --test test/lib.test.js", "start": "node bin/github-actions-security-audit.js" },
+  "engines": { "node": ">=18" },
+  "keywords": ["mcp", "mcp-server", "claude-code", "plugin", "github-actions", "ci-cd", "supply-chain", "security", "pinning", "zizmor", "devsecops"],
+  "license": "MIT"
+}

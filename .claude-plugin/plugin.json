@@ -1,0 +1,8 @@
+{
+  "name": "github-actions-security-audit",
+  "version": "0.1.0",
+  "description": "Audit GitHub Actions workflows before a rewritten action tag or injected PR title runs code in your CI: SHA pinning, token permissions, pwn requests, script injection.",
+  "author": { "name": "kshnice7-hue" },
+  "license": "MIT",
+  "keywords": ["mcp", "github-actions", "ci-cd", "supply-chain", "security"]
+}

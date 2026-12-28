@@ -1,0 +1,11 @@
+{
+  "name": "github-actions-security-audit-marketplace",
+  "owner": { "name": "kshnice7-hue" },
+  "plugins": [
+    {
+      "name": "github-actions-security-audit",
+      "source": "./",
+      "description": "GitHub Actions security audit: mutable action tags, token permissions, pull_request_target pwn requests, script injection, auto-harden + pinning plan."
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "github-actions-security-audit": {
+      "command": "node",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/bin/github-actions-security-audit.js"]
+    }
+  }
+}
